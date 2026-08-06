@@ -1,0 +1,14 @@
+```
+在test_rapidity0p6_0p9_temp里面是对应每一个rapidity bin,如果要做别的rapidity bin,就需要拷贝一个新的
+里面修改
+1. DoubleGSplusCBMy_LowpT_2Dfit_rapidity0p6_0p9_pT10p0_10p5_SEED.py的名字，例如DoubleGSplusCBMy_LowpT_2Dfit_rapidity0p0_0p3_pT10p0_10p5_SEED.py
+2. DoubleGSplusCBMy_LowpT_2Dfit_rapidity0p0_0p3_pT10p0_10p5_SEED.py里面的root名字
+3. condorfor2Dfit.sh里面的脚本名字和root名字
+
+build_fit.py是用来批量建立文件夹的，指定rapidity_bins和pt_bins，一般改rapidity_bins和template_dir就行
+python3 build_fit.py即可
+
+source_fit.py是用来提交condor拟合，指定rapidity_bins和pt_bins，一般改rapidity_bins
+
+search_result.py是用来收集search_result.py拟合收敛结果
+```
